@@ -1,0 +1,22 @@
+{
+  "name": "go-fuck-ai-taste",
+  "owner": {
+    "name": "pinkfloyds",
+    "url": "https://github.com/pinkfloyds"
+  },
+  "description": "中文写作与审稿 Skill：三道关口卡住 AI 腔。",
+  "plugins": [
+    {
+      "name": "writing-guidelines",
+      "source": "./",
+      "description": "写前定结构，写时用守门脚本硬拦 85 条禁词与 14 条正则句式，写后走五步审稿。标准 SKILL.md 格式。",
+      "version": "1.0.0",
+      "tags": [
+        "writing",
+        "chinese",
+        "ai-tone",
+        "review"
+      ]
+    }
+  ]
+}

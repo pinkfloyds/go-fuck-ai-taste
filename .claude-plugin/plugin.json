@@ -1,0 +1,19 @@
+{
+  "name": "writing-guidelines",
+  "version": "1.0.0",
+  "description": "让 Agent 写出人话的中文写作与审稿 Skill：写前定结构，写时用守门脚本硬拦 85 条禁词与 14 条正则句式，写后走五步审稿。",
+  "author": {
+    "name": "pinkfloyds",
+    "url": "https://github.com/pinkfloyds"
+  },
+  "homepage": "https://github.com/pinkfloyds/go-fuck-ai-taste",
+  "repository": "https://github.com/pinkfloyds/go-fuck-ai-taste",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "chinese",
+    "ai-tone",
+    "review",
+    "skill"
+  ]
+}

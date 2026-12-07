@@ -20,29 +20,47 @@
 
 ## 装
 
-标准 `SKILL.md` 格式，放进对应 Agent 的 skills 目录即可。
+标准 `SKILL.md` 格式，四条路，按你的 Agent 选一条。
 
-**WorkBuddy**
+### 1. 一条命令装（Claude Code / Codex / Cursor / OpenCode 等）
 
 ```bash
+npx skills add pinkfloyds/go-fuck-ai-taste -g
+```
+
+`-g` 装到用户级，去掉装到当前项目。装之前想看看这个仓库里有什么，加 `--list`。
+
+### 2. Claude Code 插件市场
+
+在 Claude Code 里执行：
+
+```
+/plugin marketplace add pinkfloyds/go-fuck-ai-taste
+/plugin install writing-guidelines@go-fuck-ai-taste
+```
+
+装完可以直接 `/writing-guidelines` 调起来，不用等它自己判断该不该触发。
+
+### 3. 手动克隆（WorkBuddy 走这条）
+
+```bash
+# WorkBuddy
 git clone https://github.com/pinkfloyds/go-fuck-ai-taste.git ~/.workbuddy/skills/writing-guidelines
-```
 
-**Claude Code**
-
-```bash
+# Claude Code
 git clone https://github.com/pinkfloyds/go-fuck-ai-taste.git ~/.claude/skills/writing-guidelines
-```
 
-**Codex**
-
-```bash
+# Codex
 git clone https://github.com/pinkfloyds/go-fuck-ai-taste.git ~/.codex/skills/writing-guidelines
 ```
 
-装完新开一个会话，Skill 才会被扫到。
+目录名必须是 `writing-guidelines`，跟 `SKILL.md` 的 `name` 字段对上。
 
-不想装 Skill 也行，把 `references/` 里的四个文件拷进你自己的 harness 目录，在 `AGENTS.md` 里加一行路由，效果差不多。
+### 4. 不装 Skill
+
+把 `references/` 里的四个文件拷进你自己的 harness 目录，在 `AGENTS.md` 里加一行路由，效果差不多。适合只想拿规则、不想引入整个 Skill 机制的人。
+
+前三条装完都要新开一个会话，Skill 才会被扫到。
 
 ## 用
 
