@@ -2,6 +2,8 @@
 
 一套让 Agent 写出人话的中文写作与审稿 Skill。三道关口卡住 AI 腔：写前定结构，写时硬拦禁词，写后走五步审稿。
 
+仓库叫 go-fuck-ai-taste，Skill 本身叫 writing-guidelines。克隆时记得落到 `writing-guidelines` 目录，`SKILL.md` 里的 `name` 字段跟目录名要对上。
+
 ## 这个仓库解决什么
 
 很多人觉得 AI 写的东西「一眼假」，问题出在没有把写作规则固化成上下文文件和硬拦截机制。光在提示词里写「不要有 AI 味」，模型下一段照样给你来一句「值得注意的是」。
@@ -23,19 +25,19 @@
 **WorkBuddy**
 
 ```bash
-git clone https://github.com/pinkfloyds/writing-guidelines.git ~/.workbuddy/skills/writing-guidelines
+git clone https://github.com/pinkfloyds/go-fuck-ai-taste.git ~/.workbuddy/skills/writing-guidelines
 ```
 
 **Claude Code**
 
 ```bash
-git clone https://github.com/pinkfloyds/writing-guidelines.git ~/.claude/skills/writing-guidelines
+git clone https://github.com/pinkfloyds/go-fuck-ai-taste.git ~/.claude/skills/writing-guidelines
 ```
 
 **Codex**
 
 ```bash
-git clone https://github.com/pinkfloyds/writing-guidelines.git ~/.codex/skills/writing-guidelines
+git clone https://github.com/pinkfloyds/go-fuck-ai-taste.git ~/.codex/skills/writing-guidelines
 ```
 
 装完新开一个会话，Skill 才会被扫到。
