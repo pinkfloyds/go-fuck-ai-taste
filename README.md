@@ -30,6 +30,10 @@ npx skills add pinkfloyds/go-fuck-ai-taste -g
 
 `-g` 装到用户级，去掉装到当前项目。装之前想看看这个仓库里有什么，加 `--list`。
 
+指定 Agent 用 `-a`，比如 `-a claude-code`、`-a codex`、`-a cursor`。完整名单跑 `npx skills add --help` 看。
+
+WorkBuddy 用户注意：CLI 里对应的 agent 名是 `codebuddy`，装到 `~/.codebuddy/skills/`。WorkBuddy 自己扫的是 `~/.workbuddy/skills/`，想稳妥就走下面第 3 条手动克隆。
+
 ### 2. Claude Code 插件市场
 
 在 Claude Code 里执行：
@@ -119,8 +123,10 @@ git clone https://github.com/pinkfloyds/go-fuck-ai-taste.git ~/.codex/skills/wri
 | `AI_TONE_GUARD_DIR` 路径不匹配 | 放行 |
 | 空 stdin | 退出码 0，不卡死 |
 | 本仓库 `SKILL.md` 自检 | 通过 |
+| `npx skills add --list` 发现仓库 | 认出 1 个 skill |
+| `npx skills add --copy -a codebuddy` | 装到 `.codebuddy/skills/writing-guidelines`，装好的副本跑守门脚本正常 |
 
-最后一项是刻意保持的：规范文件自己也得过得了自己的检查。
+倒数第二项是刻意保持的：规范文件自己也得过得了自己的检查。
 
 ## 和原版的差异
 
